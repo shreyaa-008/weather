@@ -348,14 +348,6 @@ The WeatherPulse AI/BI Dashboard provides an interactive view of weather conditi
 ![City Weather Summary](docs/screenshots/04_city_weather_summary.png)
 
 
-## 👨‍💻 Author
-
-**Tannish Garg**
-
-B.Tech – Computer Science Engineering (AI)
-
-GitHub: https://github.com/tannishgarg01
-
 ## 📜 Data Source
 
 Weather data provided by [Open-Meteo](https://open-meteo.com/).

@@ -189,9 +189,9 @@ WeatherPulse/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/tannishgarg01/WeatherPulse.git
+git clone https://github.com/shreyaa-008/weather.git
 
-cd WeatherPulse
+cd weather
 ```
 
 ### 2. Create Python Virtual Environment

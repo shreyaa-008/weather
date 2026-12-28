@@ -28,7 +28,7 @@ import {
 
 import "./App.css";
 
-const API_URL = "srv-dcp7b4sipgvc739rgghg";
+const API_URL = "https://weather-pxqz.onrender.com";
 
 function App() {
   const [kpis, setKpis] = useState(null);
